@@ -4,7 +4,7 @@ created: 2026-12-30
 file_type: markdown
 END_METADATA
 
-# Where is the Good Lord's Foot?
+# Where is the Good Lord's Foot? (in progress)
 ## Effort and Satisfaction in Software Development
 
 If an LLM can produce more executable programs than a software engineer can, and more robustly, where do we put our efforts now? And can those efforts be satisfying or fulfilling?		
